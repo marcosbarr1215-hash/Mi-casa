@@ -1,5 +1,5 @@
 // Mi Casa: primero la red (así ves los cambios), y sin conexión usa lo guardado.
-const CACHE = 'mi-casa-v1';
+const CACHE = 'mi-casa-v2';
 const ARCHIVOS = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
